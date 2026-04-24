@@ -8,7 +8,6 @@ export default function Dashboard() {
   const { accentColor } = useTheme()
 
   const activeBuilds = builds.filter(b => b.status === 'in-progress').length
-  const completedDeliverables = deliverables.filter(d => d.status === 'delivered').length
 
   const stats = [
     { label: 'Total Clients', value: clients.length, icon: Users, link: '/clients', color: 'bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400' },

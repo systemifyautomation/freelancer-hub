@@ -19,7 +19,7 @@ const STATUS_COLORS = {
 
 const EMPTY_FORM = { title: '', content: '', status: 'draft', publishedAt: '' }
 
-function Modal({ title, onClose, onSave, form, setForm, platform }) {
+function Modal({ title, onClose, onSave, form, setForm }) {
   const { accentColor } = useTheme()
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 p-4">
@@ -64,7 +64,7 @@ function Modal({ title, onClose, onSave, form, setForm, platform }) {
   )
 }
 
-function PostCard({ post, onEdit, onDelete, accentColor }) {
+function PostCard({ post, onEdit, onDelete }) {
   const [copied, setCopied] = useState(false)
 
   const handleCopy = () => {
@@ -218,7 +218,6 @@ export default function OnlinePresence() {
               post={post}
               onEdit={() => openEdit(post)}
               onDelete={() => setDeleteConfirm(post.id)}
-              accentColor={accentColor}
             />
           ))}
         </div>
@@ -227,7 +226,6 @@ export default function OnlinePresence() {
       {modal && (
         <Modal
           title={modal === 'add' ? `Add ${PLATFORM_LABELS[activeTab]} Post` : 'Edit Post'}
-          platform={activeTab}
           onClose={closeModal}
           onSave={handleSave}
           form={form}
