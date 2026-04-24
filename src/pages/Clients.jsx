@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Plus, Search, Edit2, Trash2, X, Mail, Phone, Building2 } from 'lucide-react'
+import { Plus, Search, Edit2, Trash2, X, Mail, Phone, Building2, Users } from 'lucide-react'
 import { useApp } from '../context/AppContext'
 import { useTheme } from '../context/ThemeContext'
 
