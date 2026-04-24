@@ -1,16 +1,46 @@
-# React + Vite
+# Freelancer Hub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is for supporting freelancers and agencies deliver better results to their clients and leads.
 
-Currently, two official plugins are available:
+A platform for AI automation freelancers and agencies to manage their clients, builds, deliverables, and marketing content. Backend integration via n8n webhooks. Single-user, no login required.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+- **React 18** + **Vite**
+- **React Router v6**
+- **Tailwind CSS v3** (dark mode via class strategy)
+- **Lucide React** (icons)
+- **Context API** for theme/settings and app data
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- **Dashboard** – Overview stats and quick actions
+- **Clients** – Manage client records with search and filter
+- **Builds** – Track project builds per client
+- **Deliverables** – Manage deliverables linked to builds
+- **Online Presence** – Generate and manage blog, LinkedIn, and Instagram posts via n8n
+- **Outreach** – Manage niches with ICP, offers, and email sequences
+- **Brand Identity** – Store business branding details
+- **Team** – Manage team members and roles
+- **Settings** – Theme toggle, accent color, and n8n webhook URLs
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+## Environment Variables
+
+Copy `.env.example` to `.env` and fill in your n8n webhook URLs:
+
+```bash
+cp .env.example .env
+```
+
+## Build
+
+```bash
+npm run build
+```
